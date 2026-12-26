@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.mcstudio.displaylinkext.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": [
+    "FlapDisplaySectionMixin",
+    "DisplayLinkBlockMixin"
+  ],
+  "client": [
+    "DisplayLinkScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
