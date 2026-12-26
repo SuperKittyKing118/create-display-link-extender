@@ -15,6 +15,11 @@ Display Link behaviour and adds redstone control, multiple content pages, per-pa
 
 > Minecraft 1.21.1 · NeoForge 21.1+ · Create 6.0+
 
+## Download
+
+Grab the ready-to-use jar from the [latest release](https://github.com/SuperKittyKing118/create-display-link-extender/releases/latest),
+drop it into your `mods` folder and start the game with NeoForge 21.1+ and Create 6.0+ installed.
+
 ## Screenshots
 
 | Redstone modes | Alternate / Simultaneous / Full Cycle |
