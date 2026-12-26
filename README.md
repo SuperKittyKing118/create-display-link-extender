@@ -1,4 +1,10 @@
-# Create Display Link Extender
+<p align="center">
+  <img src="docs/images/logo.png" width="180" alt="Create Display Link Extender">
+</p>
+
+<h1 align="center">Create Display Link Extender</h1>
+
+<p align="center">Amethyst Display Link — a configurable, redstone-driven Display Link for Create.</p>
 
 An addon for [Create](https://modrinth.com/mod/create) that turns the vanilla **Display Link** into a
 configurable, redstone-driven display controller.
@@ -8,6 +14,23 @@ the **Amethyst Display Link** (`displaylink_extender:ext_display_link`) — whic
 Display Link behaviour and adds redstone control, multiple content pages, per-page colours and glow.
 
 > Minecraft 1.21.1 · NeoForge 21.1+ · Create 6.0+
+
+## Screenshots
+
+| Redstone modes | Alternate / Simultaneous / Full Cycle |
+| --- | --- |
+| ![Redstone modes](docs/images/screen-1-modes.png) | ![Simultaneous](docs/images/screen-2-simultaneous.png) |
+| Vanilla / Blank mode and the cycle interval in seconds | Alternate, Simultaneous and Full Cycle, with the second line in use |
+
+| New Content Cycle | Glow on / off |
+| --- | --- |
+| ![New content cycle](docs/images/screen-3-new-content-cycle.png) | ![Glow](docs/images/screen-4-glow.png) |
+| Original content keeps running while two extra contents cycle | Per-page glow toggle |
+
+| Per-page colour |
+| --- |
+| ![Colour](docs/images/screen-5-color.png) |
+| Each page can use any of the 16 dye colours |
 
 ## Features
 
@@ -75,6 +98,7 @@ src/main/resources/assets/                   models, textures, language files
 src/main/resources/data/                     recipe, loot table
 src/main/resources/neoforge.mods.toml        mod metadata
 src/main/resources/displaylink_extender.mixins.json
+docs/images/                                 screenshots used by this README
 ```
 
 ## License
@@ -84,6 +108,10 @@ be redistributed or reused in other projects without permission. See [LICENSE](L
 
 ---
 
+<p align="center">
+  <img src="docs/images/logo.png" width="140" alt="紫晶显示链接器">
+</p>
+
 ## 中文说明
 
 **紫晶显示链接器**是机械动力（Create）的附属模组，把原版显示链接扩展成一个可配置、可受红石控制的显示控制器。
@@ -92,6 +120,23 @@ be redistributed or reused in other projects without permission. See [LICENSE](L
 - 右击打开界面，上半部分与原版显示链接一致，下半部分为本模组添加的设置。
 - 支持原版、空白、交替、同时、全循环、新内容循环六种「收到红石信号后」的行为，可选项随显示内容数量变化。
 - 循环间隔以秒为单位设置；每个显示内容可单独设置染料颜色与是否发光。
+
+### 界面截图
+
+| 红石模式（原版 / 空白） | 交替 / 同时 / 全循环 |
+| --- | --- |
+| ![红石模式](docs/images/screen-1-modes.png) | ![同时](docs/images/screen-2-simultaneous.png) |
+| 包含循环间隔（秒）设置 | 第二个显示内容占用第 2 行 |
+
+| 新内容循环 | 发光开 / 关 |
+| --- | --- |
+| ![新内容循环](docs/images/screen-3-new-content-cycle.png) | ![发光](docs/images/screen-4-glow.png) |
+| 原内容继续更新，两个额外内容互相循环 | 每个内容可单独开关发光 |
+
+| 单页颜色 |
+| --- |
+| ![颜色](docs/images/screen-5-color.png) |
+| 每个内容可选 16 种染料颜色之一 |
 
 环境要求：Minecraft 1.21.1、NeoForge 21.1 及以上、机械动力 6.0 及以上。
 
